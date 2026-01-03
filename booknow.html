@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abin Travel - Book Now</title>
+  <link rel="stylesheet" href="travel.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+ <div id="home">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Luz Travel</a>
+      <div class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="packages.html">Packages</a></li>
+          <li class="nav-item"><a class="nav-link" href="guide.html">Guide</a></li>
+          <li class="nav-item"><a class="nav-link" href="places.html">Places</a></li>
+          <li class="nav-item"><a class="nav-link" href="costs.html">Costs</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-2"><a class="btn btn-outline-light btn-sm active" href="booknow.html">Book Now</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+    <header class="hero">
+    <div class="container text-center">
+      <h1>Discover the world — handpicked packages, personalized service</h1>
+      <p class="mt-3 mb-4">Hotels • Food • Adventures • Vehicles • Itineraries — all-inclusive packages with clear costs and seamless booking.</p>
+      <div>
+        <a class="btn btn-light btn-lg me-2" href="#packages">See Packages</a>
+        <button class="btn btn-outline-light btn-lg" data-bs-toggle="modal" data-bs-target="#bookingModal">Quick Book</button>
+      </div>
+    </div>
+  </header>
+  </div>
+
+  <!-- Booking Section -->
+  <main class="py-5">
+    <section id="booknow" class="container mb-5">
+      <h2 class="mb-4">Book Your Trip</h2>
+      <form class="row g-3">
+        <div class="col-md-6">
+          <label class="form-label">Full Name</label>
+          <input type="text" class="form-control" placeholder="Enter your name">
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Email Address</label>
+          <input type="email" class="form-control" placeholder="Enter your email">
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Select Package</label>
+          <select class="form-select">
+            <option selected>Choose...</option>
+            <option>Romantic Paris - $1200</option>
+            <option>Maldives Retreat - $1500</option>
+            <option>Tokyo Adventure - $2000</option>
+          </select>
+        </div>
+        <div class="col-md-3">
+          <label class="form-label">Start Date</label>
+          <input type="date" class="form-control">
+        </div>
+        <div class="col-md-3">
+          <label class="form-label">Number of Travelers</label>
+          <input type="number" class="form-control" min="1" value="1">
+        </div>
+        <div class="col-12">
+          <button class="btn btn-success">Confirm Booking</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container text-center">
+      <p class="mb-1"><strong>Abin Travel & co</strong

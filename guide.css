@@ -1,0 +1,57 @@
+/* General Page Styling */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color:rgb(88, 85, 88);
+  scroll-behavior: smooth;
+}
+
+/* Navbar Hover Effect */
+.navbar-nav .nav-link {
+  transition: color 0.3s, transform 0.3s;
+}
+.navbar-nav .nav-link:hover {
+  color: #044555;
+  transform: scale(1.1);
+}
+
+/* Guide Card Styling */
+.guide-card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all 0.4s ease;
+}
+
+.guide-card img {
+  height: 320px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.guide-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+.guide-card:hover img {
+  transform: scale(1.1);
+  filter: brightness(1.1);
+}
+
+.guide-card .card-title {
+  color: #a82d83;
+  transition: color 0.3s;
+}
+
+.guide-card:hover .card-title {
+  color: #8d1a7a;
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: #ccc;
+}
+footer p, footer small {
+  margin: 0;
+}

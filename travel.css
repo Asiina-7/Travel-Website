@@ -1,0 +1,161 @@
+ :root{
+      --accent: #e63946;
+      --accent-dark: #b8323b;
+      --muted: #6c757d;
+    }
+    body { font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+    .navbar-brand { font-weight: 700; letter-spacing: .4px; }
+    .hero {
+      background-image:url('./image/travel\ app\ home.jpg') ;
+      background: linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.35)),  center/cover no-repeat;
+      min-height: 70vh; display:flex; align-items:center; color:#fff;
+    }
+    .hero h1 { font-size: clamp(2rem, 4vw, 3.2rem); font-weight:800; }
+    .hero p { font-size: 1.05rem; color: rgba(255,255,255,0.9); }
+
+    .card-hover { transition: transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s; }
+    .card-hover:hover { transform: translateY(-10px); box-shadow: 0 18px 40px rgba(0,0,0,.18); }
+
+    .price-tag { color: var(--accent); font-weight:700; }
+
+
+    .day-block { border-left: 4px solid var(--accent); padding: 12px; background: #fff; margin-bottom:12px; box-shadow: 0 6px 18px rgba(0,0,0,0.04); transition: transform .25s; }
+    .day-block:hover { transform: translateX(6px); }
+
+
+    .place-img { height: 180px; object-fit: cover; transition: transform .35s; }
+    .place-card:hover .place-img { transform: scale(1.06); }
+
+    .summary-key { color: var(--muted); font-size: .95rem; }
+    .summary-value { font-weight:700; color: var(--accent-dark); }
+
+    footer { background: #0b1220; color: #cbd5e1; padding: 30px 0; }
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f9fafc;
+  color: #333;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h5 {
+  font-weight: 600;
+}
+
+a {
+  text-decoration: none;
+}
+
+.hero {
+  background: linear-gradient(rgba(15, 32, 39, 0.6), rgba(32, 58, 67, 0.6)), 
+              url('./image/travel\ app\ home.jpg');
+            
+  color: #fff;
+  
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.3rem;
+  letter-spacing: 1px;
+}
+
+.card {
+  border: none;
+  border-radius: 18px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-8px);
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+.place-card img {
+  height: 220px;
+  object-fit: cover;
+  border-bottom: 3px solid #e63946;
+}
+
+.btn-danger {
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-danger:hover {
+  box-shadow: 0px 6px 15px rgba(255, 75, 43, 0.5);
+  transform: translateY(-2px);
+}
+
+.btn-outline-primary:hover {
+  background: #0077b6;
+  color: #fff;
+}
+
+
+.price-tag {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #38b000;
+}
+
+
+section h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #222;
+  position: relative;
+}
+
+section h2::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 4px;
+  margin-top: 8px;
+  background: #ff4b2b;
+  border-radius: 5px;
+}
+
+
+.table {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.table-dark th {
+  background: #1d3557 !important;
+}
+
+.table-bordered td {
+  vertical-align: middle;
+}
+
+footer {
+  background: #1d3557;
+  color: #fff;
+  padding: 20px 0;
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+}
+
+
+
+
+    @media (max-width: 767px){
+      .hero { padding: 4rem 1rem; }
+    }

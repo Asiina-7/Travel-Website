@@ -1,0 +1,31 @@
+body{
+    font-size: larger;
+}
+.package{
+    display: flex;
+    flex-direction: row;
+    gap:10px;
+}
+.btn btn-danger{
+    background-color: crimson;
+    color: crimson;
+    
+
+}
+.card { 
+       background-color: rgb(49, 156, 228);
+    color: rgb(63, 2, 37);
+    text-align: center;
+    transition: transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s; }
+.card:hover { transform: translateY(-10px); box-shadow: 0 18px 40px rgba(0,0,0,.18); }
+
+
+.btn btn-danger:hover{
+    background-color: darkgoldenrod;
+    color: rgb(63, 2, 37);
+}
+
+
+h5,p{
+    text-align: center;
+}
